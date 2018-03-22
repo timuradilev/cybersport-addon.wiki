@@ -3,7 +3,7 @@ Tracking comments methods:
 - [jQuery.initialize](https://github.com/pie6k/jquery.initialize) tracks only comments inserted into a document.
 - Event DOMNodeInserted is depreciated, but working at least in chrome.
 
-Current method: [livequery](https://github.com/hazzik/livequery ) + DOMNodeRemoved for the case when comments are removed from a document.
+Current method: [jQuery.initialize](https://github.com/pie6k/jquery.initialize) + DOMNodeRemoved for the case when comments are removed from a document.
 
 
 
